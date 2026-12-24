@@ -31,7 +31,7 @@ DEPARTMENT_BED_WEIGHTS = {
 }
 DEPARTMENTS = list(DEPARTMENT_BED_WEIGHTS)
 COLORS = {
-	"navy": "#16354D",
+	"navy": "#2CF117",
 	"teal": "#078C83",
 	"blue": "#5AA9D6",
 	"light_blue": "#CDEAF2",
