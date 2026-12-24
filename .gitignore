@@ -1,0 +1,5 @@
+hospital_dashboard.db
+hospital_dashboard.db-shm
+hospital_dashboard.db-wal
+__pycache__/
+*.py[cod]
