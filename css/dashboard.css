@@ -1,0 +1,28 @@
+:root { --ink:#16354D; --teal:#078C83; --paper:#F3F7F9; --line:#E1EAEE; --muted:#6E8492; }
+.stApp { background:var(--paper); color:var(--ink); }
+section[data-testid="stSidebar"] { width:18rem !important; min-width:18rem !important; max-width:18rem !important; }
+[data-testid="stSidebar"] { background:#102C42; border-right:1px solid #24445A; }
+[data-testid="stSidebar"] * { color:#E8F2F5; }
+[data-testid="stSidebarNav"] { padding-top:1rem; }
+[data-testid="stSidebarNav"] a { border-radius:7px; min-height:2.5rem; }
+[data-testid="stSidebar"] [data-testid="stSelectbox"] input,
+[data-testid="stSidebar"] [data-testid="stMultiSelect"] input { color:#16354D !important; }
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [role="group"],
+[data-testid="stSidebar"] [data-testid="stMultiSelect"] [role="group"] { background:#FFFFFF !important; border-color:#D7E3E8 !important; }
+[data-testid="stSidebar"] [data-testid="stSelectbox"] button { color:#16354D !important; }
+[data-testid="stSidebar"] [data-testid="stNumberInput"] input { background:#FFFFFF !important; border-color:#D7E3E8 !important; color:#16354D !important; }
+[data-testid="stSidebar"] [data-testid="stMultiSelect"] [data-tag] { background:#078C83 !important; color:#FFFFFF !important; }
+[data-testid="stSidebar"] [data-testid="stMultiSelect"] [data-tag] * { color:#FFFFFF !important; }
+h1, h2, h3, h4 { color:var(--ink); letter-spacing:0; }
+.page-title { margin:3px 0; }
+[data-testid="stMetric"] { background:#FFFFFF; padding:15px 17px; border:1px solid var(--line); border-radius:8px; min-height:112px; box-shadow:0 2px 8px rgba(22,53,77,.05); }
+[data-testid="stMetricLabel"] { color:var(--muted); font-size:.84rem; }
+[data-testid="stMetricValue"] { color:var(--ink); font-weight:700; }
+div[data-testid="stPlotlyChart"] { background:#FFFFFF; border:1px solid var(--line); border-radius:8px; padding:8px; box-shadow:0 2px 8px rgba(22,53,77,.04); }
+[data-testid="stDataFrame"] { border:1px solid var(--line); border-radius:8px; }
+[data-testid="stButton"] > button, [data-testid="stDownloadButton"] > button { border-radius:6px; min-height:2.5rem; }
+.top-header { padding:5px 0 14px; border-bottom:1px solid #DDE7EB; margin-bottom:18px; }
+.eyebrow { color:var(--teal); font-size:11px; font-weight:700; text-transform:uppercase; }
+.source-note { color:var(--muted); font-size:12px; margin-top:4px; }
+.profile-chip { border-left:1px solid #DDE7EB; padding:8px 0 8px 12px; color:var(--ink); font-size:13px; font-weight:600; white-space:nowrap; }
+@media (max-width: 720px) { section[data-testid="stSidebar"] { width:18rem !important; min-width:18rem !important; } [data-testid="stMetric"] { padding:12px; min-height:100px; } }
